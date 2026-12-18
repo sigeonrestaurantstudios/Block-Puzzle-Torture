@@ -1,7 +1,10 @@
 Block Puzzle Torture
 
 https://sigeon-restaurant-studios.itch.io/block-puzzle-torture
-sigeonrestaurantstudios.lovable.app
+
+https://sigeonrestaurantstudios.lovable.app
+
+ https://sigeonrestaurantstudios.github.io/Block-Puzzle-Torture/
 
 
 They just want to fit in. Some of them won't.
