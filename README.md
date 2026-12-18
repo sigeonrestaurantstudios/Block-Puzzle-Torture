@@ -1,5 +1,7 @@
 Block Puzzle Torture
 
+Bin Update it out! Play now
+
 https://sigeon-restaurant-studios.itch.io/block-puzzle-torture
 
 https://sigeonrestaurantstudios.lovable.app
