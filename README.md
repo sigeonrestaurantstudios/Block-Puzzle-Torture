@@ -1,5 +1,9 @@
 Block Puzzle Torture
 
+https://sigeon-restaurant-studios.itch.io/block-puzzle-torture
+sigeonrestaurantstudios.lovable.app
+
+
 They just want to fit in. Some of them won't.
 
 Block Puzzle Torture is a puzzle game about living blocks with big eyes and tiny arms. Your job is simple: fill the board completely, with no gaps. Then throw the leftover blocks in the bin.
