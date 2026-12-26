@@ -1,6 +1,6 @@
 Block Puzzle Torture
 
-Friendly Mode Update is out! Play now
+The Uprising Update is out! Play now
 
 https://sigeon-restaurant-studios.itch.io/block-puzzle-torture
 
